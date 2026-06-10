@@ -1,0 +1,637 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="0.00,0.00,1000.00,1000.00"
+             origBoundary="-10000000000.00,-10000000000.00,10000000000.00,10000000000.00"
+             projParameter="!"/>
+
+    <type id="urban_road" priority="1" numLanes="1" speed="13.89"/>
+
+    <!-- ============================================================ -->
+    <!-- EDGES: 80 directed edges (40 horizontal + 40 vertical)       -->
+    <!-- Horizontal edges: bidirectional between adjacent columns      -->
+    <!-- Vertical edges: bidirectional between adjacent rows           -->
+    <!-- ============================================================ -->
+
+    <!-- Row 0 (y=100) horizontal edges -->
+    <edge id="e_n00_n01" from="n_0_0" to="n_0_1" priority="1" type="urban_road">
+        <lane id="e_n00_n01_0" index="0" speed="13.89" length="200.00" shape="100.00,100.00 300.00,100.00"/>
+    </edge>
+    <edge id="e_n01_n00" from="n_0_1" to="n_0_0" priority="1" type="urban_road">
+        <lane id="e_n01_n00_0" index="0" speed="13.89" length="200.00" shape="300.00,100.00 100.00,100.00"/>
+    </edge>
+    <edge id="e_n01_n02" from="n_0_1" to="n_0_2" priority="1" type="urban_road">
+        <lane id="e_n01_n02_0" index="0" speed="13.89" length="200.00" shape="300.00,100.00 500.00,100.00"/>
+    </edge>
+    <edge id="e_n02_n01" from="n_0_2" to="n_0_1" priority="1" type="urban_road">
+        <lane id="e_n02_n01_0" index="0" speed="13.89" length="200.00" shape="500.00,100.00 300.00,100.00"/>
+    </edge>
+    <edge id="e_n02_n03" from="n_0_2" to="n_0_3" priority="1" type="urban_road">
+        <lane id="e_n02_n03_0" index="0" speed="13.89" length="200.00" shape="500.00,100.00 700.00,100.00"/>
+    </edge>
+    <edge id="e_n03_n02" from="n_0_3" to="n_0_2" priority="1" type="urban_road">
+        <lane id="e_n03_n02_0" index="0" speed="13.89" length="200.00" shape="700.00,100.00 500.00,100.00"/>
+    </edge>
+    <edge id="e_n03_n04" from="n_0_3" to="n_0_4" priority="1" type="urban_road">
+        <lane id="e_n03_n04_0" index="0" speed="13.89" length="200.00" shape="700.00,100.00 900.00,100.00"/>
+    </edge>
+    <edge id="e_n04_n03" from="n_0_4" to="n_0_3" priority="1" type="urban_road">
+        <lane id="e_n04_n03_0" index="0" speed="13.89" length="200.00" shape="900.00,100.00 700.00,100.00"/>
+    </edge>
+
+    <!-- Row 1 (y=300) horizontal edges -->
+    <edge id="e_n10_n11" from="n_1_0" to="n_1_1" priority="1" type="urban_road">
+        <lane id="e_n10_n11_0" index="0" speed="13.89" length="200.00" shape="100.00,300.00 300.00,300.00"/>
+    </edge>
+    <edge id="e_n11_n10" from="n_1_1" to="n_1_0" priority="1" type="urban_road">
+        <lane id="e_n11_n10_0" index="0" speed="13.89" length="200.00" shape="300.00,300.00 100.00,300.00"/>
+    </edge>
+    <edge id="e_n11_n12" from="n_1_1" to="n_1_2" priority="1" type="urban_road">
+        <lane id="e_n11_n12_0" index="0" speed="13.89" length="200.00" shape="300.00,300.00 500.00,300.00"/>
+    </edge>
+    <edge id="e_n12_n11" from="n_1_2" to="n_1_1" priority="1" type="urban_road">
+        <lane id="e_n12_n11_0" index="0" speed="13.89" length="200.00" shape="500.00,300.00 300.00,300.00"/>
+    </edge>
+    <edge id="e_n12_n13" from="n_1_2" to="n_1_3" priority="1" type="urban_road">
+        <lane id="e_n12_n13_0" index="0" speed="13.89" length="200.00" shape="500.00,300.00 700.00,300.00"/>
+    </edge>
+    <edge id="e_n13_n12" from="n_1_3" to="n_1_2" priority="1" type="urban_road">
+        <lane id="e_n13_n12_0" index="0" speed="13.89" length="200.00" shape="700.00,300.00 500.00,300.00"/>
+    </edge>
+    <edge id="e_n13_n14" from="n_1_3" to="n_1_4" priority="1" type="urban_road">
+        <lane id="e_n13_n14_0" index="0" speed="13.89" length="200.00" shape="700.00,300.00 900.00,300.00"/>
+    </edge>
+    <edge id="e_n14_n13" from="n_1_4" to="n_1_3" priority="1" type="urban_road">
+        <lane id="e_n14_n13_0" index="0" speed="13.89" length="200.00" shape="900.00,300.00 700.00,300.00"/>
+    </edge>
+
+    <!-- Row 2 (y=500) horizontal edges -->
+    <edge id="e_n20_n21" from="n_2_0" to="n_2_1" priority="1" type="urban_road">
+        <lane id="e_n20_n21_0" index="0" speed="13.89" length="200.00" shape="100.00,500.00 300.00,500.00"/>
+    </edge>
+    <edge id="e_n21_n20" from="n_2_1" to="n_2_0" priority="1" type="urban_road">
+        <lane id="e_n21_n20_0" index="0" speed="13.89" length="200.00" shape="300.00,500.00 100.00,500.00"/>
+    </edge>
+    <edge id="e_n21_n22" from="n_2_1" to="n_2_2" priority="1" type="urban_road">
+        <lane id="e_n21_n22_0" index="0" speed="13.89" length="200.00" shape="300.00,500.00 500.00,500.00"/>
+    </edge>
+    <edge id="e_n22_n21" from="n_2_2" to="n_2_1" priority="1" type="urban_road">
+        <lane id="e_n22_n21_0" index="0" speed="13.89" length="200.00" shape="500.00,500.00 300.00,500.00"/>
+    </edge>
+    <edge id="e_n22_n23" from="n_2_2" to="n_2_3" priority="1" type="urban_road">
+        <lane id="e_n22_n23_0" index="0" speed="13.89" length="200.00" shape="500.00,500.00 700.00,500.00"/>
+    </edge>
+    <edge id="e_n23_n22" from="n_2_3" to="n_2_2" priority="1" type="urban_road">
+        <lane id="e_n23_n22_0" index="0" speed="13.89" length="200.00" shape="700.00,500.00 500.00,500.00"/>
+    </edge>
+    <edge id="e_n23_n24" from="n_2_3" to="n_2_4" priority="1" type="urban_road">
+        <lane id="e_n23_n24_0" index="0" speed="13.89" length="200.00" shape="700.00,500.00 900.00,500.00"/>
+    </edge>
+    <edge id="e_n24_n23" from="n_2_4" to="n_2_3" priority="1" type="urban_road">
+        <lane id="e_n24_n23_0" index="0" speed="13.89" length="200.00" shape="900.00,500.00 700.00,500.00"/>
+    </edge>
+
+    <!-- Row 3 (y=700) horizontal edges -->
+    <edge id="e_n30_n31" from="n_3_0" to="n_3_1" priority="1" type="urban_road">
+        <lane id="e_n30_n31_0" index="0" speed="13.89" length="200.00" shape="100.00,700.00 300.00,700.00"/>
+    </edge>
+    <edge id="e_n31_n30" from="n_3_1" to="n_3_0" priority="1" type="urban_road">
+        <lane id="e_n31_n30_0" index="0" speed="13.89" length="200.00" shape="300.00,700.00 100.00,700.00"/>
+    </edge>
+    <edge id="e_n31_n32" from="n_3_1" to="n_3_2" priority="1" type="urban_road">
+        <lane id="e_n31_n32_0" index="0" speed="13.89" length="200.00" shape="300.00,700.00 500.00,700.00"/>
+    </edge>
+    <edge id="e_n32_n31" from="n_3_2" to="n_3_1" priority="1" type="urban_road">
+        <lane id="e_n32_n31_0" index="0" speed="13.89" length="200.00" shape="500.00,700.00 300.00,700.00"/>
+    </edge>
+    <edge id="e_n32_n33" from="n_3_2" to="n_3_3" priority="1" type="urban_road">
+        <lane id="e_n32_n33_0" index="0" speed="13.89" length="200.00" shape="500.00,700.00 700.00,700.00"/>
+    </edge>
+    <edge id="e_n33_n32" from="n_3_3" to="n_3_2" priority="1" type="urban_road">
+        <lane id="e_n33_n32_0" index="0" speed="13.89" length="200.00" shape="700.00,700.00 500.00,700.00"/>
+    </edge>
+    <edge id="e_n33_n34" from="n_3_3" to="n_3_4" priority="1" type="urban_road">
+        <lane id="e_n33_n34_0" index="0" speed="13.89" length="200.00" shape="700.00,700.00 900.00,700.00"/>
+    </edge>
+    <edge id="e_n34_n33" from="n_3_4" to="n_3_3" priority="1" type="urban_road">
+        <lane id="e_n34_n33_0" index="0" speed="13.89" length="200.00" shape="900.00,700.00 700.00,700.00"/>
+    </edge>
+
+    <!-- Row 4 (y=900) horizontal edges -->
+    <edge id="e_n40_n41" from="n_4_0" to="n_4_1" priority="1" type="urban_road">
+        <lane id="e_n40_n41_0" index="0" speed="13.89" length="200.00" shape="100.00,900.00 300.00,900.00"/>
+    </edge>
+    <edge id="e_n41_n40" from="n_4_1" to="n_4_0" priority="1" type="urban_road">
+        <lane id="e_n41_n40_0" index="0" speed="13.89" length="200.00" shape="300.00,900.00 100.00,900.00"/>
+    </edge>
+    <edge id="e_n41_n42" from="n_4_1" to="n_4_2" priority="1" type="urban_road">
+        <lane id="e_n41_n42_0" index="0" speed="13.89" length="200.00" shape="300.00,900.00 500.00,900.00"/>
+    </edge>
+    <edge id="e_n42_n41" from="n_4_2" to="n_4_1" priority="1" type="urban_road">
+        <lane id="e_n42_n41_0" index="0" speed="13.89" length="200.00" shape="500.00,900.00 300.00,900.00"/>
+    </edge>
+    <edge id="e_n42_n43" from="n_4_2" to="n_4_3" priority="1" type="urban_road">
+        <lane id="e_n42_n43_0" index="0" speed="13.89" length="200.00" shape="500.00,900.00 700.00,900.00"/>
+    </edge>
+    <edge id="e_n43_n42" from="n_4_3" to="n_4_2" priority="1" type="urban_road">
+        <lane id="e_n43_n42_0" index="0" speed="13.89" length="200.00" shape="700.00,900.00 500.00,900.00"/>
+    </edge>
+    <edge id="e_n43_n44" from="n_4_3" to="n_4_4" priority="1" type="urban_road">
+        <lane id="e_n43_n44_0" index="0" speed="13.89" length="200.00" shape="700.00,900.00 900.00,900.00"/>
+    </edge>
+    <edge id="e_n44_n43" from="n_4_4" to="n_4_3" priority="1" type="urban_road">
+        <lane id="e_n44_n43_0" index="0" speed="13.89" length="200.00" shape="900.00,900.00 700.00,900.00"/>
+    </edge>
+
+    <!-- Column 0 (x=100) vertical edges -->
+    <edge id="e_n00_n10" from="n_0_0" to="n_1_0" priority="1" type="urban_road">
+        <lane id="e_n00_n10_0" index="0" speed="13.89" length="200.00" shape="100.00,100.00 100.00,300.00"/>
+    </edge>
+    <edge id="e_n10_n00" from="n_1_0" to="n_0_0" priority="1" type="urban_road">
+        <lane id="e_n10_n00_0" index="0" speed="13.89" length="200.00" shape="100.00,300.00 100.00,100.00"/>
+    </edge>
+    <edge id="e_n10_n20" from="n_1_0" to="n_2_0" priority="1" type="urban_road">
+        <lane id="e_n10_n20_0" index="0" speed="13.89" length="200.00" shape="100.00,300.00 100.00,500.00"/>
+    </edge>
+    <edge id="e_n20_n10" from="n_2_0" to="n_1_0" priority="1" type="urban_road">
+        <lane id="e_n20_n10_0" index="0" speed="13.89" length="200.00" shape="100.00,500.00 100.00,300.00"/>
+    </edge>
+    <edge id="e_n20_n30" from="n_2_0" to="n_3_0" priority="1" type="urban_road">
+        <lane id="e_n20_n30_0" index="0" speed="13.89" length="200.00" shape="100.00,500.00 100.00,700.00"/>
+    </edge>
+    <edge id="e_n30_n20" from="n_3_0" to="n_2_0" priority="1" type="urban_road">
+        <lane id="e_n30_n20_0" index="0" speed="13.89" length="200.00" shape="100.00,700.00 100.00,500.00"/>
+    </edge>
+    <edge id="e_n30_n40" from="n_3_0" to="n_4_0" priority="1" type="urban_road">
+        <lane id="e_n30_n40_0" index="0" speed="13.89" length="200.00" shape="100.00,700.00 100.00,900.00"/>
+    </edge>
+    <edge id="e_n40_n30" from="n_4_0" to="n_3_0" priority="1" type="urban_road">
+        <lane id="e_n40_n30_0" index="0" speed="13.89" length="200.00" shape="100.00,900.00 100.00,700.00"/>
+    </edge>
+
+    <!-- Column 1 (x=300) vertical edges -->
+    <edge id="e_n01_n11" from="n_0_1" to="n_1_1" priority="1" type="urban_road">
+        <lane id="e_n01_n11_0" index="0" speed="13.89" length="200.00" shape="300.00,100.00 300.00,300.00"/>
+    </edge>
+    <edge id="e_n11_n01" from="n_1_1" to="n_0_1" priority="1" type="urban_road">
+        <lane id="e_n11_n01_0" index="0" speed="13.89" length="200.00" shape="300.00,300.00 300.00,100.00"/>
+    </edge>
+    <edge id="e_n11_n21" from="n_1_1" to="n_2_1" priority="1" type="urban_road">
+        <lane id="e_n11_n21_0" index="0" speed="13.89" length="200.00" shape="300.00,300.00 300.00,500.00"/>
+    </edge>
+    <edge id="e_n21_n11" from="n_2_1" to="n_1_1" priority="1" type="urban_road">
+        <lane id="e_n21_n11_0" index="0" speed="13.89" length="200.00" shape="300.00,500.00 300.00,300.00"/>
+    </edge>
+    <edge id="e_n21_n31" from="n_2_1" to="n_3_1" priority="1" type="urban_road">
+        <lane id="e_n21_n31_0" index="0" speed="13.89" length="200.00" shape="300.00,500.00 300.00,700.00"/>
+    </edge>
+    <edge id="e_n31_n21" from="n_3_1" to="n_2_1" priority="1" type="urban_road">
+        <lane id="e_n31_n21_0" index="0" speed="13.89" length="200.00" shape="300.00,700.00 300.00,500.00"/>
+    </edge>
+    <edge id="e_n31_n41" from="n_3_1" to="n_4_1" priority="1" type="urban_road">
+        <lane id="e_n31_n41_0" index="0" speed="13.89" length="200.00" shape="300.00,700.00 300.00,900.00"/>
+    </edge>
+    <edge id="e_n41_n31" from="n_4_1" to="n_3_1" priority="1" type="urban_road">
+        <lane id="e_n41_n31_0" index="0" speed="13.89" length="200.00" shape="300.00,900.00 300.00,700.00"/>
+    </edge>
+
+    <!-- Column 2 (x=500) vertical edges -->
+    <edge id="e_n02_n12" from="n_0_2" to="n_1_2" priority="1" type="urban_road">
+        <lane id="e_n02_n12_0" index="0" speed="13.89" length="200.00" shape="500.00,100.00 500.00,300.00"/>
+    </edge>
+    <edge id="e_n12_n02" from="n_1_2" to="n_0_2" priority="1" type="urban_road">
+        <lane id="e_n12_n02_0" index="0" speed="13.89" length="200.00" shape="500.00,300.00 500.00,100.00"/>
+    </edge>
+    <edge id="e_n12_n22" from="n_1_2" to="n_2_2" priority="1" type="urban_road">
+        <lane id="e_n12_n22_0" index="0" speed="13.89" length="200.00" shape="500.00,300.00 500.00,500.00"/>
+    </edge>
+    <edge id="e_n22_n12" from="n_2_2" to="n_1_2" priority="1" type="urban_road">
+        <lane id="e_n22_n12_0" index="0" speed="13.89" length="200.00" shape="500.00,500.00 500.00,300.00"/>
+    </edge>
+    <edge id="e_n22_n32" from="n_2_2" to="n_3_2" priority="1" type="urban_road">
+        <lane id="e_n22_n32_0" index="0" speed="13.89" length="200.00" shape="500.00,500.00 500.00,700.00"/>
+    </edge>
+    <edge id="e_n32_n22" from="n_3_2" to="n_2_2" priority="1" type="urban_road">
+        <lane id="e_n32_n22_0" index="0" speed="13.89" length="200.00" shape="500.00,700.00 500.00,500.00"/>
+    </edge>
+    <edge id="e_n32_n42" from="n_3_2" to="n_4_2" priority="1" type="urban_road">
+        <lane id="e_n32_n42_0" index="0" speed="13.89" length="200.00" shape="500.00,700.00 500.00,900.00"/>
+    </edge>
+    <edge id="e_n42_n32" from="n_4_2" to="n_3_2" priority="1" type="urban_road">
+        <lane id="e_n42_n32_0" index="0" speed="13.89" length="200.00" shape="500.00,900.00 500.00,700.00"/>
+    </edge>
+
+    <!-- Column 3 (x=700) vertical edges -->
+    <edge id="e_n03_n13" from="n_0_3" to="n_1_3" priority="1" type="urban_road">
+        <lane id="e_n03_n13_0" index="0" speed="13.89" length="200.00" shape="700.00,100.00 700.00,300.00"/>
+    </edge>
+    <edge id="e_n13_n03" from="n_1_3" to="n_0_3" priority="1" type="urban_road">
+        <lane id="e_n13_n03_0" index="0" speed="13.89" length="200.00" shape="700.00,300.00 700.00,100.00"/>
+    </edge>
+    <edge id="e_n13_n23" from="n_1_3" to="n_2_3" priority="1" type="urban_road">
+        <lane id="e_n13_n23_0" index="0" speed="13.89" length="200.00" shape="700.00,300.00 700.00,500.00"/>
+    </edge>
+    <edge id="e_n23_n13" from="n_2_3" to="n_1_3" priority="1" type="urban_road">
+        <lane id="e_n23_n13_0" index="0" speed="13.89" length="200.00" shape="700.00,500.00 700.00,300.00"/>
+    </edge>
+    <edge id="e_n23_n33" from="n_2_3" to="n_3_3" priority="1" type="urban_road">
+        <lane id="e_n23_n33_0" index="0" speed="13.89" length="200.00" shape="700.00,500.00 700.00,700.00"/>
+    </edge>
+    <edge id="e_n33_n23" from="n_3_3" to="n_2_3" priority="1" type="urban_road">
+        <lane id="e_n33_n23_0" index="0" speed="13.89" length="200.00" shape="700.00,700.00 700.00,500.00"/>
+    </edge>
+    <edge id="e_n33_n43" from="n_3_3" to="n_4_3" priority="1" type="urban_road">
+        <lane id="e_n33_n43_0" index="0" speed="13.89" length="200.00" shape="700.00,700.00 700.00,900.00"/>
+    </edge>
+    <edge id="e_n43_n33" from="n_4_3" to="n_3_3" priority="1" type="urban_road">
+        <lane id="e_n43_n33_0" index="0" speed="13.89" length="200.00" shape="700.00,900.00 700.00,700.00"/>
+    </edge>
+
+    <!-- Column 4 (x=900) vertical edges -->
+    <edge id="e_n04_n14" from="n_0_4" to="n_1_4" priority="1" type="urban_road">
+        <lane id="e_n04_n14_0" index="0" speed="13.89" length="200.00" shape="900.00,100.00 900.00,300.00"/>
+    </edge>
+    <edge id="e_n14_n04" from="n_1_4" to="n_0_4" priority="1" type="urban_road">
+        <lane id="e_n14_n04_0" index="0" speed="13.89" length="200.00" shape="900.00,300.00 900.00,100.00"/>
+    </edge>
+    <edge id="e_n14_n24" from="n_1_4" to="n_2_4" priority="1" type="urban_road">
+        <lane id="e_n14_n24_0" index="0" speed="13.89" length="200.00" shape="900.00,300.00 900.00,500.00"/>
+    </edge>
+    <edge id="e_n24_n14" from="n_2_4" to="n_1_4" priority="1" type="urban_road">
+        <lane id="e_n24_n14_0" index="0" speed="13.89" length="200.00" shape="900.00,500.00 900.00,300.00"/>
+    </edge>
+    <edge id="e_n24_n34" from="n_2_4" to="n_3_4" priority="1" type="urban_road">
+        <lane id="e_n24_n34_0" index="0" speed="13.89" length="200.00" shape="900.00,500.00 900.00,700.00"/>
+    </edge>
+    <edge id="e_n34_n24" from="n_3_4" to="n_2_4" priority="1" type="urban_road">
+        <lane id="e_n34_n24_0" index="0" speed="13.89" length="200.00" shape="900.00,700.00 900.00,500.00"/>
+    </edge>
+    <edge id="e_n34_n44" from="n_3_4" to="n_4_4" priority="1" type="urban_road">
+        <lane id="e_n34_n44_0" index="0" speed="13.89" length="200.00" shape="900.00,700.00 900.00,900.00"/>
+    </edge>
+    <edge id="e_n44_n34" from="n_4_4" to="n_3_4" priority="1" type="urban_road">
+        <lane id="e_n44_n34_0" index="0" speed="13.89" length="200.00" shape="900.00,900.00 900.00,700.00"/>
+    </edge>
+
+    <!-- ============================================================ -->
+    <!-- JUNCTIONS: 25 junctions (5x5 grid)                           -->
+    <!-- Border junctions = dead_end, Interior junctions = priority   -->
+    <!-- ============================================================ -->
+
+    <!-- Row 0 (y=100) -->
+    <junction id="n_0_0" type="dead_end" x="100.00" y="100.00"
+              incLanes="e_n01_n00_0 e_n10_n00_0"
+              intLanes=""
+              shape="96.80,96.80 96.80,103.20 103.20,103.20 103.20,96.80 96.80,96.80"/>
+    <junction id="n_0_1" type="dead_end" x="300.00" y="100.00"
+              incLanes="e_n00_n01_0 e_n02_n01_0 e_n11_n01_0"
+              intLanes=""
+              shape="296.80,96.80 296.80,103.20 303.20,103.20 303.20,96.80 296.80,96.80"/>
+    <junction id="n_0_2" type="dead_end" x="500.00" y="100.00"
+              incLanes="e_n01_n02_0 e_n03_n02_0 e_n12_n02_0"
+              intLanes=""
+              shape="496.80,96.80 496.80,103.20 503.20,103.20 503.20,96.80 496.80,96.80"/>
+    <junction id="n_0_3" type="dead_end" x="700.00" y="100.00"
+              incLanes="e_n02_n03_0 e_n04_n03_0 e_n13_n03_0"
+              intLanes=""
+              shape="696.80,96.80 696.80,103.20 703.20,103.20 703.20,96.80 696.80,96.80"/>
+    <junction id="n_0_4" type="dead_end" x="900.00" y="100.00"
+              incLanes="e_n03_n04_0 e_n14_n04_0"
+              intLanes=""
+              shape="896.80,96.80 896.80,103.20 903.20,103.20 903.20,96.80 896.80,96.80"/>
+
+    <!-- Row 1 (y=300) -->
+    <junction id="n_1_0" type="dead_end" x="100.00" y="300.00"
+              incLanes="e_n11_n10_0 e_n00_n10_0 e_n20_n10_0"
+              intLanes=""
+              shape="96.80,296.80 96.80,303.20 103.20,303.20 103.20,296.80 96.80,296.80"/>
+    <junction id="n_1_1" type="priority" x="300.00" y="300.00"
+              incLanes="e_n10_n11_0 e_n12_n11_0 e_n01_n11_0 e_n21_n11_0"
+              intLanes=""
+              shape="296.80,296.80 296.80,303.20 303.20,303.20 303.20,296.80 296.80,296.80"/>
+    <junction id="n_1_2" type="priority" x="500.00" y="300.00"
+              incLanes="e_n11_n12_0 e_n13_n12_0 e_n02_n12_0 e_n22_n12_0"
+              intLanes=""
+              shape="496.80,296.80 496.80,303.20 503.20,303.20 503.20,296.80 496.80,296.80"/>
+    <junction id="n_1_3" type="priority" x="700.00" y="300.00"
+              incLanes="e_n12_n13_0 e_n14_n13_0 e_n03_n13_0 e_n23_n13_0"
+              intLanes=""
+              shape="696.80,296.80 696.80,303.20 703.20,303.20 703.20,296.80 696.80,296.80"/>
+    <junction id="n_1_4" type="dead_end" x="900.00" y="300.00"
+              incLanes="e_n13_n14_0 e_n04_n14_0 e_n24_n14_0"
+              intLanes=""
+              shape="896.80,296.80 896.80,303.20 903.20,303.20 903.20,296.80 896.80,296.80"/>
+
+    <!-- Row 2 (y=500) -->
+    <junction id="n_2_0" type="dead_end" x="100.00" y="500.00"
+              incLanes="e_n21_n20_0 e_n10_n20_0 e_n30_n20_0"
+              intLanes=""
+              shape="96.80,496.80 96.80,503.20 103.20,503.20 103.20,496.80 96.80,496.80"/>
+    <junction id="n_2_1" type="priority" x="300.00" y="500.00"
+              incLanes="e_n20_n21_0 e_n22_n21_0 e_n11_n21_0 e_n31_n21_0"
+              intLanes=""
+              shape="296.80,496.80 296.80,503.20 303.20,503.20 303.20,496.80 296.80,496.80"/>
+    <junction id="n_2_2" type="priority" x="500.00" y="500.00"
+              incLanes="e_n21_n22_0 e_n23_n22_0 e_n12_n22_0 e_n32_n22_0"
+              intLanes=""
+              shape="496.80,496.80 496.80,503.20 503.20,503.20 503.20,496.80 496.80,496.80"/>
+    <junction id="n_2_3" type="priority" x="700.00" y="500.00"
+              incLanes="e_n22_n23_0 e_n24_n23_0 e_n13_n23_0 e_n33_n23_0"
+              intLanes=""
+              shape="696.80,496.80 696.80,503.20 703.20,503.20 703.20,496.80 696.80,496.80"/>
+    <junction id="n_2_4" type="dead_end" x="900.00" y="500.00"
+              incLanes="e_n23_n24_0 e_n14_n24_0 e_n34_n24_0"
+              intLanes=""
+              shape="896.80,496.80 896.80,503.20 903.20,503.20 903.20,496.80 896.80,496.80"/>
+
+    <!-- Row 3 (y=700) -->
+    <junction id="n_3_0" type="dead_end" x="100.00" y="700.00"
+              incLanes="e_n31_n30_0 e_n20_n30_0 e_n40_n30_0"
+              intLanes=""
+              shape="96.80,696.80 96.80,703.20 103.20,703.20 103.20,696.80 96.80,696.80"/>
+    <junction id="n_3_1" type="priority" x="300.00" y="700.00"
+              incLanes="e_n30_n31_0 e_n32_n31_0 e_n21_n31_0 e_n41_n31_0"
+              intLanes=""
+              shape="296.80,696.80 296.80,703.20 303.20,703.20 303.20,696.80 296.80,696.80"/>
+    <junction id="n_3_2" type="priority" x="500.00" y="700.00"
+              incLanes="e_n31_n32_0 e_n33_n32_0 e_n22_n32_0 e_n42_n32_0"
+              intLanes=""
+              shape="496.80,696.80 496.80,703.20 503.20,703.20 503.20,696.80 496.80,696.80"/>
+    <junction id="n_3_3" type="priority" x="700.00" y="700.00"
+              incLanes="e_n32_n33_0 e_n34_n33_0 e_n23_n33_0 e_n43_n33_0"
+              intLanes=""
+              shape="696.80,696.80 696.80,703.20 703.20,703.20 703.20,696.80 696.80,696.80"/>
+    <junction id="n_3_4" type="dead_end" x="900.00" y="700.00"
+              incLanes="e_n33_n34_0 e_n24_n34_0 e_n44_n34_0"
+              intLanes=""
+              shape="896.80,696.80 896.80,703.20 903.20,703.20 903.20,696.80 896.80,696.80"/>
+
+    <!-- Row 4 (y=900) -->
+    <junction id="n_4_0" type="dead_end" x="100.00" y="900.00"
+              incLanes="e_n41_n40_0 e_n30_n40_0"
+              intLanes=""
+              shape="96.80,896.80 96.80,903.20 103.20,903.20 103.20,896.80 96.80,896.80"/>
+    <junction id="n_4_1" type="dead_end" x="300.00" y="900.00"
+              incLanes="e_n40_n41_0 e_n42_n41_0 e_n31_n41_0"
+              intLanes=""
+              shape="296.80,896.80 296.80,903.20 303.20,903.20 303.20,896.80 296.80,896.80"/>
+    <junction id="n_4_2" type="dead_end" x="500.00" y="900.00"
+              incLanes="e_n41_n42_0 e_n43_n42_0 e_n32_n42_0"
+              intLanes=""
+              shape="496.80,896.80 496.80,903.20 503.20,903.20 503.20,896.80 496.80,896.80"/>
+    <junction id="n_4_3" type="dead_end" x="700.00" y="900.00"
+              incLanes="e_n42_n43_0 e_n44_n43_0 e_n33_n43_0"
+              intLanes=""
+              shape="696.80,896.80 696.80,903.20 703.20,903.20 703.20,896.80 696.80,896.80"/>
+    <junction id="n_4_4" type="dead_end" x="900.00" y="900.00"
+              incLanes="e_n43_n44_0 e_n34_n44_0"
+              intLanes=""
+              shape="896.80,896.80 896.80,903.20 903.20,903.20 903.20,896.80 896.80,896.80"/>
+
+    <!-- ============================================================ -->
+    <!-- CONNECTIONS                                                   -->
+    <!-- At each junction: incoming edge -> outgoing edge (no U-turns) -->
+    <!-- ============================================================ -->
+
+    <!-- Junction n_0_0 (corner, dead_end) -->
+    <connection from="e_n01_n00" to="e_n00_n10" fromLane="0" toLane="0"/>
+    <connection from="e_n10_n00" to="e_n00_n01" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_0_1 (edge, dead_end) -->
+    <connection from="e_n00_n01" to="e_n01_n02" fromLane="0" toLane="0"/>
+    <connection from="e_n00_n01" to="e_n01_n11" fromLane="0" toLane="0"/>
+    <connection from="e_n02_n01" to="e_n01_n00" fromLane="0" toLane="0"/>
+    <connection from="e_n02_n01" to="e_n01_n11" fromLane="0" toLane="0"/>
+    <connection from="e_n11_n01" to="e_n01_n00" fromLane="0" toLane="0"/>
+    <connection from="e_n11_n01" to="e_n01_n02" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_0_2 (edge, dead_end) -->
+    <connection from="e_n01_n02" to="e_n02_n03" fromLane="0" toLane="0"/>
+    <connection from="e_n01_n02" to="e_n02_n12" fromLane="0" toLane="0"/>
+    <connection from="e_n03_n02" to="e_n02_n01" fromLane="0" toLane="0"/>
+    <connection from="e_n03_n02" to="e_n02_n12" fromLane="0" toLane="0"/>
+    <connection from="e_n12_n02" to="e_n02_n01" fromLane="0" toLane="0"/>
+    <connection from="e_n12_n02" to="e_n02_n03" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_0_3 (edge, dead_end) -->
+    <connection from="e_n02_n03" to="e_n03_n04" fromLane="0" toLane="0"/>
+    <connection from="e_n02_n03" to="e_n03_n13" fromLane="0" toLane="0"/>
+    <connection from="e_n04_n03" to="e_n03_n02" fromLane="0" toLane="0"/>
+    <connection from="e_n04_n03" to="e_n03_n13" fromLane="0" toLane="0"/>
+    <connection from="e_n13_n03" to="e_n03_n02" fromLane="0" toLane="0"/>
+    <connection from="e_n13_n03" to="e_n03_n04" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_0_4 (corner, dead_end) -->
+    <connection from="e_n03_n04" to="e_n04_n14" fromLane="0" toLane="0"/>
+    <connection from="e_n14_n04" to="e_n04_n03" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_1_0 (edge, dead_end) -->
+    <connection from="e_n11_n10" to="e_n10_n00" fromLane="0" toLane="0"/>
+    <connection from="e_n11_n10" to="e_n10_n20" fromLane="0" toLane="0"/>
+    <connection from="e_n00_n10" to="e_n10_n11" fromLane="0" toLane="0"/>
+    <connection from="e_n00_n10" to="e_n10_n20" fromLane="0" toLane="0"/>
+    <connection from="e_n20_n10" to="e_n10_n11" fromLane="0" toLane="0"/>
+    <connection from="e_n20_n10" to="e_n10_n00" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_1_1 (interior, priority) -->
+    <connection from="e_n10_n11" to="e_n11_n12" fromLane="0" toLane="0"/>
+    <connection from="e_n10_n11" to="e_n11_n01" fromLane="0" toLane="0"/>
+    <connection from="e_n10_n11" to="e_n11_n21" fromLane="0" toLane="0"/>
+    <connection from="e_n12_n11" to="e_n11_n10" fromLane="0" toLane="0"/>
+    <connection from="e_n12_n11" to="e_n11_n01" fromLane="0" toLane="0"/>
+    <connection from="e_n12_n11" to="e_n11_n21" fromLane="0" toLane="0"/>
+    <connection from="e_n01_n11" to="e_n11_n10" fromLane="0" toLane="0"/>
+    <connection from="e_n01_n11" to="e_n11_n12" fromLane="0" toLane="0"/>
+    <connection from="e_n01_n11" to="e_n11_n21" fromLane="0" toLane="0"/>
+    <connection from="e_n21_n11" to="e_n11_n10" fromLane="0" toLane="0"/>
+    <connection from="e_n21_n11" to="e_n11_n12" fromLane="0" toLane="0"/>
+    <connection from="e_n21_n11" to="e_n11_n01" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_1_2 (interior, priority) -->
+    <connection from="e_n11_n12" to="e_n12_n13" fromLane="0" toLane="0"/>
+    <connection from="e_n11_n12" to="e_n12_n02" fromLane="0" toLane="0"/>
+    <connection from="e_n11_n12" to="e_n12_n22" fromLane="0" toLane="0"/>
+    <connection from="e_n13_n12" to="e_n12_n11" fromLane="0" toLane="0"/>
+    <connection from="e_n13_n12" to="e_n12_n02" fromLane="0" toLane="0"/>
+    <connection from="e_n13_n12" to="e_n12_n22" fromLane="0" toLane="0"/>
+    <connection from="e_n02_n12" to="e_n12_n11" fromLane="0" toLane="0"/>
+    <connection from="e_n02_n12" to="e_n12_n13" fromLane="0" toLane="0"/>
+    <connection from="e_n02_n12" to="e_n12_n22" fromLane="0" toLane="0"/>
+    <connection from="e_n22_n12" to="e_n12_n11" fromLane="0" toLane="0"/>
+    <connection from="e_n22_n12" to="e_n12_n13" fromLane="0" toLane="0"/>
+    <connection from="e_n22_n12" to="e_n12_n02" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_1_3 (interior, priority) -->
+    <connection from="e_n12_n13" to="e_n13_n14" fromLane="0" toLane="0"/>
+    <connection from="e_n12_n13" to="e_n13_n03" fromLane="0" toLane="0"/>
+    <connection from="e_n12_n13" to="e_n13_n23" fromLane="0" toLane="0"/>
+    <connection from="e_n14_n13" to="e_n13_n12" fromLane="0" toLane="0"/>
+    <connection from="e_n14_n13" to="e_n13_n03" fromLane="0" toLane="0"/>
+    <connection from="e_n14_n13" to="e_n13_n23" fromLane="0" toLane="0"/>
+    <connection from="e_n03_n13" to="e_n13_n12" fromLane="0" toLane="0"/>
+    <connection from="e_n03_n13" to="e_n13_n14" fromLane="0" toLane="0"/>
+    <connection from="e_n03_n13" to="e_n13_n23" fromLane="0" toLane="0"/>
+    <connection from="e_n23_n13" to="e_n13_n12" fromLane="0" toLane="0"/>
+    <connection from="e_n23_n13" to="e_n13_n14" fromLane="0" toLane="0"/>
+    <connection from="e_n23_n13" to="e_n13_n03" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_1_4 (edge, dead_end) -->
+    <connection from="e_n13_n14" to="e_n14_n04" fromLane="0" toLane="0"/>
+    <connection from="e_n13_n14" to="e_n14_n24" fromLane="0" toLane="0"/>
+    <connection from="e_n04_n14" to="e_n14_n13" fromLane="0" toLane="0"/>
+    <connection from="e_n04_n14" to="e_n14_n24" fromLane="0" toLane="0"/>
+    <connection from="e_n24_n14" to="e_n14_n13" fromLane="0" toLane="0"/>
+    <connection from="e_n24_n14" to="e_n14_n04" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_2_0 (edge, dead_end) -->
+    <connection from="e_n21_n20" to="e_n20_n10" fromLane="0" toLane="0"/>
+    <connection from="e_n21_n20" to="e_n20_n30" fromLane="0" toLane="0"/>
+    <connection from="e_n10_n20" to="e_n20_n21" fromLane="0" toLane="0"/>
+    <connection from="e_n10_n20" to="e_n20_n30" fromLane="0" toLane="0"/>
+    <connection from="e_n30_n20" to="e_n20_n21" fromLane="0" toLane="0"/>
+    <connection from="e_n30_n20" to="e_n20_n10" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_2_1 (interior, priority) -->
+    <connection from="e_n20_n21" to="e_n21_n22" fromLane="0" toLane="0"/>
+    <connection from="e_n20_n21" to="e_n21_n11" fromLane="0" toLane="0"/>
+    <connection from="e_n20_n21" to="e_n21_n31" fromLane="0" toLane="0"/>
+    <connection from="e_n22_n21" to="e_n21_n20" fromLane="0" toLane="0"/>
+    <connection from="e_n22_n21" to="e_n21_n11" fromLane="0" toLane="0"/>
+    <connection from="e_n22_n21" to="e_n21_n31" fromLane="0" toLane="0"/>
+    <connection from="e_n11_n21" to="e_n21_n20" fromLane="0" toLane="0"/>
+    <connection from="e_n11_n21" to="e_n21_n22" fromLane="0" toLane="0"/>
+    <connection from="e_n11_n21" to="e_n21_n31" fromLane="0" toLane="0"/>
+    <connection from="e_n31_n21" to="e_n21_n20" fromLane="0" toLane="0"/>
+    <connection from="e_n31_n21" to="e_n21_n22" fromLane="0" toLane="0"/>
+    <connection from="e_n31_n21" to="e_n21_n11" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_2_2 (center, priority) - RSU location -->
+    <connection from="e_n21_n22" to="e_n22_n23" fromLane="0" toLane="0"/>
+    <connection from="e_n21_n22" to="e_n22_n12" fromLane="0" toLane="0"/>
+    <connection from="e_n21_n22" to="e_n22_n32" fromLane="0" toLane="0"/>
+    <connection from="e_n23_n22" to="e_n22_n21" fromLane="0" toLane="0"/>
+    <connection from="e_n23_n22" to="e_n22_n12" fromLane="0" toLane="0"/>
+    <connection from="e_n23_n22" to="e_n22_n32" fromLane="0" toLane="0"/>
+    <connection from="e_n12_n22" to="e_n22_n21" fromLane="0" toLane="0"/>
+    <connection from="e_n12_n22" to="e_n22_n23" fromLane="0" toLane="0"/>
+    <connection from="e_n12_n22" to="e_n22_n32" fromLane="0" toLane="0"/>
+    <connection from="e_n32_n22" to="e_n22_n21" fromLane="0" toLane="0"/>
+    <connection from="e_n32_n22" to="e_n22_n23" fromLane="0" toLane="0"/>
+    <connection from="e_n32_n22" to="e_n22_n12" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_2_3 (interior, priority) -->
+    <connection from="e_n22_n23" to="e_n23_n24" fromLane="0" toLane="0"/>
+    <connection from="e_n22_n23" to="e_n23_n13" fromLane="0" toLane="0"/>
+    <connection from="e_n22_n23" to="e_n23_n33" fromLane="0" toLane="0"/>
+    <connection from="e_n24_n23" to="e_n23_n22" fromLane="0" toLane="0"/>
+    <connection from="e_n24_n23" to="e_n23_n13" fromLane="0" toLane="0"/>
+    <connection from="e_n24_n23" to="e_n23_n33" fromLane="0" toLane="0"/>
+    <connection from="e_n13_n23" to="e_n23_n22" fromLane="0" toLane="0"/>
+    <connection from="e_n13_n23" to="e_n23_n24" fromLane="0" toLane="0"/>
+    <connection from="e_n13_n23" to="e_n23_n33" fromLane="0" toLane="0"/>
+    <connection from="e_n33_n23" to="e_n23_n22" fromLane="0" toLane="0"/>
+    <connection from="e_n33_n23" to="e_n23_n24" fromLane="0" toLane="0"/>
+    <connection from="e_n33_n23" to="e_n23_n13" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_2_4 (edge, dead_end) -->
+    <connection from="e_n23_n24" to="e_n24_n14" fromLane="0" toLane="0"/>
+    <connection from="e_n23_n24" to="e_n24_n34" fromLane="0" toLane="0"/>
+    <connection from="e_n14_n24" to="e_n24_n23" fromLane="0" toLane="0"/>
+    <connection from="e_n14_n24" to="e_n24_n34" fromLane="0" toLane="0"/>
+    <connection from="e_n34_n24" to="e_n24_n23" fromLane="0" toLane="0"/>
+    <connection from="e_n34_n24" to="e_n24_n14" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_3_0 (edge, dead_end) -->
+    <connection from="e_n31_n30" to="e_n30_n20" fromLane="0" toLane="0"/>
+    <connection from="e_n31_n30" to="e_n30_n40" fromLane="0" toLane="0"/>
+    <connection from="e_n20_n30" to="e_n30_n31" fromLane="0" toLane="0"/>
+    <connection from="e_n20_n30" to="e_n30_n40" fromLane="0" toLane="0"/>
+    <connection from="e_n40_n30" to="e_n30_n31" fromLane="0" toLane="0"/>
+    <connection from="e_n40_n30" to="e_n30_n20" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_3_1 (interior, priority) -->
+    <connection from="e_n30_n31" to="e_n31_n32" fromLane="0" toLane="0"/>
+    <connection from="e_n30_n31" to="e_n31_n21" fromLane="0" toLane="0"/>
+    <connection from="e_n30_n31" to="e_n31_n41" fromLane="0" toLane="0"/>
+    <connection from="e_n32_n31" to="e_n31_n30" fromLane="0" toLane="0"/>
+    <connection from="e_n32_n31" to="e_n31_n21" fromLane="0" toLane="0"/>
+    <connection from="e_n32_n31" to="e_n31_n41" fromLane="0" toLane="0"/>
+    <connection from="e_n21_n31" to="e_n31_n30" fromLane="0" toLane="0"/>
+    <connection from="e_n21_n31" to="e_n31_n32" fromLane="0" toLane="0"/>
+    <connection from="e_n21_n31" to="e_n31_n41" fromLane="0" toLane="0"/>
+    <connection from="e_n41_n31" to="e_n31_n30" fromLane="0" toLane="0"/>
+    <connection from="e_n41_n31" to="e_n31_n32" fromLane="0" toLane="0"/>
+    <connection from="e_n41_n31" to="e_n31_n21" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_3_2 (interior, priority) -->
+    <connection from="e_n31_n32" to="e_n32_n33" fromLane="0" toLane="0"/>
+    <connection from="e_n31_n32" to="e_n32_n22" fromLane="0" toLane="0"/>
+    <connection from="e_n31_n32" to="e_n32_n42" fromLane="0" toLane="0"/>
+    <connection from="e_n33_n32" to="e_n32_n31" fromLane="0" toLane="0"/>
+    <connection from="e_n33_n32" to="e_n32_n22" fromLane="0" toLane="0"/>
+    <connection from="e_n33_n32" to="e_n32_n42" fromLane="0" toLane="0"/>
+    <connection from="e_n22_n32" to="e_n32_n31" fromLane="0" toLane="0"/>
+    <connection from="e_n22_n32" to="e_n32_n33" fromLane="0" toLane="0"/>
+    <connection from="e_n22_n32" to="e_n32_n42" fromLane="0" toLane="0"/>
+    <connection from="e_n42_n32" to="e_n32_n31" fromLane="0" toLane="0"/>
+    <connection from="e_n42_n32" to="e_n32_n33" fromLane="0" toLane="0"/>
+    <connection from="e_n42_n32" to="e_n32_n22" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_3_3 (interior, priority) -->
+    <connection from="e_n32_n33" to="e_n33_n34" fromLane="0" toLane="0"/>
+    <connection from="e_n32_n33" to="e_n33_n23" fromLane="0" toLane="0"/>
+    <connection from="e_n32_n33" to="e_n33_n43" fromLane="0" toLane="0"/>
+    <connection from="e_n34_n33" to="e_n33_n32" fromLane="0" toLane="0"/>
+    <connection from="e_n34_n33" to="e_n33_n23" fromLane="0" toLane="0"/>
+    <connection from="e_n34_n33" to="e_n33_n43" fromLane="0" toLane="0"/>
+    <connection from="e_n23_n33" to="e_n33_n32" fromLane="0" toLane="0"/>
+    <connection from="e_n23_n33" to="e_n33_n34" fromLane="0" toLane="0"/>
+    <connection from="e_n23_n33" to="e_n33_n43" fromLane="0" toLane="0"/>
+    <connection from="e_n43_n33" to="e_n33_n32" fromLane="0" toLane="0"/>
+    <connection from="e_n43_n33" to="e_n33_n34" fromLane="0" toLane="0"/>
+    <connection from="e_n43_n33" to="e_n33_n23" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_3_4 (edge, dead_end) -->
+    <connection from="e_n33_n34" to="e_n34_n24" fromLane="0" toLane="0"/>
+    <connection from="e_n33_n34" to="e_n34_n44" fromLane="0" toLane="0"/>
+    <connection from="e_n24_n34" to="e_n34_n33" fromLane="0" toLane="0"/>
+    <connection from="e_n24_n34" to="e_n34_n44" fromLane="0" toLane="0"/>
+    <connection from="e_n44_n34" to="e_n34_n33" fromLane="0" toLane="0"/>
+    <connection from="e_n44_n34" to="e_n34_n24" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_4_0 (corner, dead_end) -->
+    <connection from="e_n41_n40" to="e_n40_n30" fromLane="0" toLane="0"/>
+    <connection from="e_n30_n40" to="e_n40_n41" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_4_1 (edge, dead_end) -->
+    <connection from="e_n40_n41" to="e_n41_n42" fromLane="0" toLane="0"/>
+    <connection from="e_n40_n41" to="e_n41_n31" fromLane="0" toLane="0"/>
+    <connection from="e_n42_n41" to="e_n41_n40" fromLane="0" toLane="0"/>
+    <connection from="e_n42_n41" to="e_n41_n31" fromLane="0" toLane="0"/>
+    <connection from="e_n31_n41" to="e_n41_n40" fromLane="0" toLane="0"/>
+    <connection from="e_n31_n41" to="e_n41_n42" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_4_2 (edge, dead_end) -->
+    <connection from="e_n41_n42" to="e_n42_n43" fromLane="0" toLane="0"/>
+    <connection from="e_n41_n42" to="e_n42_n32" fromLane="0" toLane="0"/>
+    <connection from="e_n43_n42" to="e_n42_n41" fromLane="0" toLane="0"/>
+    <connection from="e_n43_n42" to="e_n42_n32" fromLane="0" toLane="0"/>
+    <connection from="e_n32_n42" to="e_n42_n41" fromLane="0" toLane="0"/>
+    <connection from="e_n32_n42" to="e_n42_n43" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_4_3 (edge, dead_end) -->
+    <connection from="e_n42_n43" to="e_n43_n44" fromLane="0" toLane="0"/>
+    <connection from="e_n42_n43" to="e_n43_n33" fromLane="0" toLane="0"/>
+    <connection from="e_n44_n43" to="e_n43_n42" fromLane="0" toLane="0"/>
+    <connection from="e_n44_n43" to="e_n43_n33" fromLane="0" toLane="0"/>
+    <connection from="e_n33_n43" to="e_n43_n42" fromLane="0" toLane="0"/>
+    <connection from="e_n33_n43" to="e_n43_n44" fromLane="0" toLane="0"/>
+
+    <!-- Junction n_4_4 (corner, dead_end) -->
+    <connection from="e_n43_n44" to="e_n44_n34" fromLane="0" toLane="0"/>
+    <connection from="e_n34_n44" to="e_n44_n43" fromLane="0" toLane="0"/>
+
+</net>

@@ -1,0 +1,76 @@
+# ============================================
+# VANET Sybil Attack Detection - .gitignore
+# ============================================
+
+# --- OMNeT++ Build Artifacts ---
+*.o
+*.d
+*.exe
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+out/
+Debug/
+Release/
+*.elog
+*.vci
+*.vec
+*.sca
+*.anf
+results/
+
+# Generated message files
+*_m.h
+*_m.cc
+
+# OMNeT++ IDE
+.project
+.cproject
+.nedfolders
+.settings/
+.oppbuildspec
+.oppfeaturestate
+
+# --- SUMO ---
+*.sumo.cfg.bak
+sumo-output/
+tripinfo.xml
+*.dump
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+*.ipynb_checkpoints
+
+# --- Data & Output (keep structure, ignore generated data) ---
+# Uncomment the following if you don't want to track generated data
+# data/*.csv
+# outputs/graphs/*.png
+# outputs/results.csv
+# outputs/sybil_assignment_log.json
+
+# --- System Files ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# --- IDE ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Logs ---
+*.log

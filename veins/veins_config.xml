@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <copy file="map.net.xml" />
+    <copy file="vehicles.rou.xml" />
+    <copy file="simulation.sumocfg" type="config" />
+</launch>

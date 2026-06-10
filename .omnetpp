@@ -1,0 +1,12 @@
+# ============================================
+# OMNeT++ Project Configuration
+# ============================================
+# Project: VANET Sybil Attack Detection
+# OMNeT++: 6.0.2
+# Veins: 5.3.1
+# ============================================
+
+[General]
+project-name = vanet-sybil-detection
+ned-path = omnetpp;${VEINS_DIR}/src/veins
+image-path = ${VEINS_DIR}/images
